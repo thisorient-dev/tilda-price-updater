@@ -27,19 +27,19 @@
     {
       "name": "Фильтр Кения Гатомбоя alcohol-free",
       "weight": "200 г",
-      "count": "11",
+      "count": "10",
       "price": "30.00"
     },
     {
       "name": "Фильтр Колумбия Санта Роса alcohol-free",
       "weight": "200 г",
-      "count": "7",
+      "count": "6",
       "price": "30.00"
     },
     {
       "name": "Фильтр Эфиопия Ненсебо alcohol-free",
       "weight": "200 г",
-      "count": "7",
+      "count": "6",
       "price": "30.00"
     },
     {
@@ -255,7 +255,7 @@
     {
       "name": "Эспрессо Эфиопия Телила",
       "weight": "1 кг",
-      "count": "8",
+      "count": "7",
       "price": "76.00"
     },
     {
@@ -271,5 +271,5 @@
       "price": "89.50"
     }
   ],
-  "lastUpdateTime": "01.01.2027, 14:14:50"
+  "lastUpdateTime": "01.01.2027, 16:57:30"
 }
